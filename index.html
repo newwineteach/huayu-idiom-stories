@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>成語故事與生活會話｜會話訓練一B</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="top-row">
+        <div>
+          <h1 class="brand-title">成語故事集 <span class="brand-sub">會話訓練一B</span></h1>
+        </div>
+        <div class="top-actions">
+          <button id="projectorToggle" class="toggle-btn desktop-only" type="button" aria-pressed="false">
+            📽 投影放大
+          </button>
+          <button id="pinyinToggle" class="toggle-btn active" type="button" aria-pressed="true">
+            拼音：開
+          </button>
+          <button id="drawBtn" class="dice-btn" type="button">
+            🎲 抽卡討論
+          </button>
+        </div>
+      </div>
+      <nav id="pillStrip" class="pill-strip" aria-label="選擇成語故事"></nav>
+    </header>
+
+    <main id="mainContent" class="content"></main>
+
+    <footer class="bottom-nav">
+      <button id="prevBtn" class="nav-btn" type="button">← 上一個</button>
+      <span id="navProgress" class="nav-progress">1 / 7</span>
+      <button id="nextBtn" class="nav-btn" type="button">下一個 →</button>
+    </footer>
+  </div>
+
+  <!-- Random Draw Modal -->
+  <div id="drawModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="drawModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="drawModalTitle" class="modal-title">🎲 隨機抽卡挑戰</h2>
+        <button id="closeModalBtn" class="close-btn" type="button" aria-label="關閉">✕</button>
+      </div>
+      <div class="draw-box">
+        <div id="drawTag" class="draw-tag">生活情境猜成語</div>
+        <div id="drawMain" class="draw-main"></div>
+        <div id="drawAnswer" class="draw-answer"></div>
+      </div>
+      <div class="modal-actions">
+        <button id="revealDrawBtn" class="secondary-btn" type="button">看參考答案</button>
+        <button id="nextDrawBtn" class="primary-btn" type="button">再抽一張</button>
+      </div>
+    </div>
+  </div>
+
+  <audio id="storyAudio" preload="metadata"></audio>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
